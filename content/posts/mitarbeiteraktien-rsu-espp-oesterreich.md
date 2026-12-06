@@ -22,6 +22,19 @@ Steuerlich passieren dabei zwei getrennte Dinge, und die Abrechnung des Brokers 
 - **Mehrere Zuteilungen derselben Aktie** werden nicht einzeln abgerechnet, sondern mit dem **gleitenden Durchschnittspreis** (§ 27a Abs 4 Z 3 EStG).
 - **In Euro**, nicht in Dollar: Anschaffung zum Kurs des Zuteilungstags, Verkauf zum Kurs des Verkaufstags.
 
+## Sonderfall: Aktien über eine Mitarbeiterbeteiligungsstiftung
+
+Manche österreichische Konzerne, etwa die voestalpine, geben ihre Aktien nicht über einen US-Plan-Broker aus, sondern über eine **Mitarbeiterbeteiligungsstiftung**. Dann ist fast alles einfacher:
+
+- **Bis 4.500 Euro im Jahr ist der Vorteil steuerfrei** (§ 3 Abs 1 Z 15 lit c EStG). Beim Erwerb fällt deshalb meist keine Lohnsteuer an.
+- **Die Stiftung verwahrt die Aktien bis zum Ende des Dienstverhältnisses.** Du bekommst in dieser Zeit nur eine jährliche Mitteilung, wie viele Aktien Dir zugerechnet werden. Bekommst Du sie früher ausgefolgt, wird der steuerfreie Betrag nachträglich als Lohn versteuert.
+- **Der Anschaffungswert ist laut Gesetz der Wert der Aktien zum Zeitpunkt der Abgabe an Dich.** Bei mehreren Zuteilungen ergibt das wieder einen Durchschnittspreis.
+- **Nach dem Ausscheiden** werden die Aktien auf Dein Depot übertragen. Liegt es bei einer österreichischen Bank, zieht sie beim Verkauf die KESt selbst ab. Damit ist die Steuer erledigt, eine E1kv brauchst Du dafür nicht.
+
+Prüf nach der Übertragung am Depotauszug, ob die Bank die Anschaffungskosten aus der Stiftung übernommen hat. Fehlen sie, setzt die Bank einen pauschalen Wert an, und Du zahlst zu viel KESt. Eine Erklärung brauchst Du trotzdem, wenn Du Gewinne aus diesen Aktien mit Verlusten bei einer anderen Bank ausgleichen willst.
+
+Der Rest dieses Artikels betrifft Aktien bei einem ausländischen Plan-Broker.
+
 ## Teil 1: Der Lohn beim Vesting
 
 Bei einer RSU bekommst Du die Aktie zu einem festgelegten Tag ohne eigene Zahlung. Der Kurswert an diesem Tag ist ein **Vorteil aus dem Dienstverhältnis**, also Arbeitslohn. Beim ESPP ist es der Rabatt, den Du gegenüber dem Börsenkurs bekommst.
@@ -94,7 +107,7 @@ Für Arbeitnehmer wird die Erklärung ab **730 Euro** anderer Einkünfte im Jahr
 
 ### Quellen
 
-- [§ 3 EStG (RIS)](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004570&Paragraf=3) — Befreiung für Mitarbeiterbeteiligungen, Abs 1 Z 15
+- [§ 3 EStG (RIS)](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004570&Paragraf=3) — Befreiung für Mitarbeiterbeteiligungen, Abs 1 Z 15 lit b (Hinterlegung) und lit c (Mitarbeiterbeteiligungsstiftung)
 - [EStR 2000 Rz 7726a (Findok)](https://findok.bmf.gv.at/findok/volltext?segmentId=6e9d0f2a-2e2d-4d16-b6fb-79dd919df2ab) — Anschaffungskosten von Wertpapieren, die als Sachbezug gewährt werden
 - [WKO: Mitarbeiterbeteiligung am Kapital](https://www.wko.at/lohnverrechnung/mitarbeiterbeteiligung-am-kapital) — Wert zum Erwerbszeitpunkt einschließlich des steuerfreien Vorteils als Anschaffungskosten
 - [USP: Steuerliche Begünstigungen bei Mitarbeiterbeteiligungen](https://www.usp.gv.at/themen/mitarbeiter-und-gesundheit/entgelt/steuerliche-beguenstigungen-im-zusammenhang-mit-mitarbeiterbeteiligungen.html) — Grenzen, Behaltefrist, Hinterlegung, Anschaffungskosten
