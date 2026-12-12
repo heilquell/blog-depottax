@@ -63,6 +63,8 @@ Zwei Dinge zum Rückkauf solltest Du wissen:
 - **Durchschnittspreis statt Einzelstück.** In Österreich gilt je Depot und Wertpapier der gleitende Durchschnittspreis (§ 27a Abs 4 Z 3 EStG). Du kannst also nicht gezielt die teuer gekaufte Tranche verkaufen. Ein Teilverkauf realisiert den Verlust zum Durchschnitt.
 - **Neuer Einstand.** Kaufst Du nach einem vollständigen Verkauf zurück, ist der neue Kaufpreis Deine Anschaffungskosten. Den Verlust, den Du jetzt nutzt, versteuerst Du beim späteren Verkauf als höheren Gewinn mit. Das ist ein Zeitgewinn, kein Geschenk.
 
+Warum dabei die Reihenfolge zählt (erst verkaufen, dann kaufen) und was bei Teilverkäufen passiert, rechnen wir in [Verlust realisieren und zurückkaufen](/posts/verlust-realisieren-und-zurueckkaufen/) mit drei Beispielen durch.
+
 ## Die Falle: Verluste gegen Dividenden mit Quellensteuer
 
 Hier kippt die Rechnung am häufigsten. Auf ausländische Dividenden wurde meist schon Quellensteuer abgezogen, bei US-Aktien 15 %. Diese wird auf die österreichischen 27,5 % angerechnet, Du zahlst nur die Differenz von 12,5 %.
